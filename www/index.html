@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Ясный взгляд — Карта дня</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header class="app-header">
+            <div class="ornament">✦ ✦ ✦</div>
+            <h1>Ясный взгляд</h1>
+            <p class="subtitle">Карты направляют, а решение за вами</p>
+        </header>
+
+        <!-- Выбор режима -->
+        <div class="modes">
+            <button class="mode-btn active" data-mode="day">На день</button>
+            <button class="mode-btn" data-mode="week">На неделю</button>
+            <button class="mode-btn" data-mode="yesno">Да / Нет</button>
+        </div>
+
+        <!-- Карта -->
+        <main class="card-section">
+            <div id="card" class="card">
+                <div id="card-content" class="card-content">
+                    <span class="card-placeholder">✦</span>
+                    <p class="hint">Нажмите «Вытянуть карту»</p>
+                </div>
+            </div>
+
+            <button id="draw-btn" class="btn">Вытянуть карту</button>
+
+            <!-- Кнопка поделиться (появляется после расклада) -->
+            <button id="share-btn" class="btn-outline" style="display: none;">Поделиться результатом</button>
+        </main>
+
+        <!-- История -->
+        <section class="history-section">
+            <h2 class="section-title">История</h2>
+            <div id="history-list" class="history-list">
+                <p class="empty-history">Здесь появятся ваши расклады</p>
+            </div>
+            <button id="clear-history" class="clear-btn" style="display: none;">Очистить историю</button>
+        </section>
+
+        <!-- Подвал / дисклеймер -->
+        <footer class="app-footer">
+            <p>18+. Приложение создано для самопознания и развлечения. Вы принимаете решения самостоятельно. Карты не заменяют врача, юриста или психолога.</p>
+            <p class="author">Проект Жанны Шаламовой</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
